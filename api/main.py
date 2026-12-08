@@ -3,7 +3,7 @@ from pathlib import Path
 import pandas as pd
 import joblib
 
-from schemas import ChurnInput, BatchChurnInput
+from api.schemas import ChurnInput, BatchChurnInput
 
 # Initialize FastAPI
 app = FastAPI(
@@ -20,8 +20,6 @@ MODEL_PATH = PROJECT_ROOT / "models" / "churn_pipeline.pkl"
 
 if not MODEL_PATH.exists():
     raise FileNotFoundError(f"Model file not found: {MODEL_PATH}")
-
-print("Loaded model from:", MODEL_PATH)
 
 model = joblib.load(MODEL_PATH)
 
