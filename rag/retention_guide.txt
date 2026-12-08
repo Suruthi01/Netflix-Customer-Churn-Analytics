@@ -1,0 +1,51 @@
+NETFLIX CUSTOMER RETENTION KNOWLEDGE BASE
+(Simulated portfolio project knowledge base)
+
+1. CUSTOMER RE-ENGAGEMENT
+
+Customers who have not logged in for 30 days
+may need a re-engagement campaign.
+
+Suggested actions:
+- Send a personalised email.
+- Highlight newly released content.
+- Recommend content based on viewing preferences.
+
+2. LOW VIEWING ACTIVITY
+
+Customers with low viewing activity may benefit
+from personalised content recommendations.
+
+Suggested actions:
+- Recommend popular movies and shows.
+- Highlight content from their favourite genre.
+- Monitor engagement changes.
+
+3. SUBSCRIPTION ENGAGEMENT
+
+Customers may have different subscription needs.
+
+Suggested actions:
+- Review subscription suitability.
+- Explain available subscription features.
+- Provide relevant plan information.
+
+4. HIGH CHURN RISK
+
+Customers classified as high churn risk by
+the prediction model should be prioritised
+for retention outreach.
+
+Suggested actions:
+- Review customer engagement signals.
+- Create a personalised retention plan.
+- Monitor future customer activity.
+
+5. CUSTOMER ENGAGEMENT MONITORING
+
+Customer engagement can be monitored using:
+- Last login activity.
+- Total watch hours.
+- Average daily watch time.
+- Subscription type.
+- Content preferences.
